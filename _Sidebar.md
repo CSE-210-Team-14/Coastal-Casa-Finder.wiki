@@ -1,6 +1,4 @@
 Resources:
 
-***
-Maven: https://spring.io/guides/gs/maven/
+Maven Guide: https://spring.io/guides/gs/maven/
 
-***
