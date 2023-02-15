@@ -1,10 +1,13 @@
-Landlord Model:
+Docs
 
 ***
-private long id;
 
-private String email;
+Landlord Model:
+
+private long id: Unique ID for the Landlord Record
+
+private String email: Login Email information
    
-private String password;
+private String password: Landlord Passowrd
 
 ***
